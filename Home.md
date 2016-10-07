@@ -1,0 +1,1 @@
+![](https://www.bing.com/images/search?q=bruce+lee+difficult+life+quote&view=detailv2&&id=F833C3257FB69AD71357794893FAECA3BE853537&selectedIndex=0&ccid=zhQ5Vm1l&simid=607988545035109072&thid=OIP.Mce1439566d650ebc222077c5e7ac736ao0&ajaxhist=0)Welcome to the Tribute-Page wiki!
